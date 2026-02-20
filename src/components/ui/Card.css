@@ -1,0 +1,8 @@
+.card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    /* "Cards: subtle border, no drop shadows" - strictly following this */
+    box-shadow: none;
+}

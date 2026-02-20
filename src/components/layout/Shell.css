@@ -1,0 +1,116 @@
+.shell-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+}
+
+/* Top Bar */
+.shell-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    padding: 0 var(--spacing-lg);
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--bg-color);
+}
+
+.shell-project-name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.shell-progress {
+    font-family: var(--font-serif);
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.status-badge {
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    background-color: #e0e0e0;
+    font-weight: 500;
+}
+
+.status-in-progress {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+/* Context Header */
+.shell-context-header {
+    padding: var(--spacing-lg) var(--spacing-lg) var(--spacing-md);
+}
+
+.shell-context-header h1 {
+    font-size: 32px;
+    margin-bottom: var(--spacing-xs);
+    color: var(--text-primary);
+}
+
+.shell-context-header p {
+    color: var(--text-secondary);
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Main Content */
+.shell-main {
+    display: flex;
+    flex: 1;
+    /* Fills remaining space */
+    padding: 0 var(--spacing-lg) var(--spacing-xl);
+    /* Bottom padding for footer space */
+    gap: var(--spacing-lg);
+}
+
+.shell-workspace {
+    flex: 7;
+    /* 70% width */
+}
+
+.shell-secondary-panel {
+    flex: 3;
+    /* 30% width */
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    height: fit-content;
+}
+
+/* Proof Footer */
+.shell-footer {
+    position: sticky;
+    bottom: 0;
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    padding: var(--spacing-md) var(--spacing-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.proof-checklist {
+    display: flex;
+    gap: var(--spacing-lg);
+}
+
+.proof-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.proof-item input {
+    accent-color: var(--color-success);
+    width: 16px;
+    height: 16px;
+}
